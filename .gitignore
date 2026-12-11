@@ -1,0 +1,17 @@
+node_modules
+dist
+dist-app
+.page-entries
+app
+app_info.json
+.env
+.env.*
+!.env.example
+*.local
+.DS_Store
+.vscode
+.idea
+*.log
+*.zip
+ZET-debug.log
+/extensions.code-workspace

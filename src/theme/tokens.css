@@ -1,0 +1,258 @@
+/*
+  Backstage page kit — theme tokens
+  Values aligned with ULS light/dark/cobalt themes (uls repo dark-mode.less / themes.less).
+  Body classes match product: ulx-default-mode, ulx-dark-mode, ulx-cobalt-theme, etc.
+*/
+
+/* -------------------------------------------------------------------------- */
+/* Light (default)                                                            */
+/* -------------------------------------------------------------------------- */
+.ulx-default-mode {
+  --bs-primary: #4757f2;
+  --bs-primary-hover: #313bcc;
+  --bs-primary-fg: #ffffff;
+  --bs-primary-disabled: #818ae5;
+  --bs-primary-text: #4757f2;
+  --bs-primary-layer1: #f5f8ff;
+  --bs-primary-layer2: #edf1ff;
+  --bs-primary-layer3: #e2e8ff;
+  --bs-primary-layer4: #9cacff;
+
+  --bs-success: #22c55e;
+  --bs-success-fg: #ffffff;
+  --bs-success-bg: #dcfce7;
+  --bs-warning: #f59e0b;
+  --bs-warning-fg: #ffffff;
+  --bs-warning-bg: #fffbeb;
+  --bs-danger: #ef4444;
+  --bs-danger-fg: #ffffff;
+  --bs-danger-bg: #fef2f2;
+  --bs-info: #3b82f6;
+  --bs-info-fg: #ffffff;
+  --bs-info-bg: #eff6ff;
+
+  --bs-text: #000000;
+  --bs-text-secondary: #4b5563;
+  --bs-text-muted: #8995a0;
+  --bs-placeholder: #888585;
+
+  /* Page canvas (Backstage content area) vs white cards/surfaces */
+  --bs-body-bg: #f5f6f8;
+  --bs-surface: #ffffff;
+  --bs-surface-2: #f8f9fb;
+  --bs-surface-3: #f2f3f5;
+  --bs-secondary-bg: #e2e7eb;
+  --bs-nav-bg: #1a1a2e;
+  --bs-sidebar-bg: #f8f9fb;
+  --bs-sidebar-active-bg: #edf1ff;
+  --bs-alert-bg: #fff8e6;
+  --bs-alert-border: #f5d78e;
+  --bs-overlay: rgba(0, 0, 0, 0.54);
+  --bs-shadow-overlay: 0 12px 32px rgba(0, 0, 0, 0.16);
+  --bs-focus-ring: color-mix(in srgb, var(--bs-primary) 25%, transparent);
+
+  --bs-border: #e5e7eb;
+  --bs-border-dark: #d1d5db;
+
+  --bs-input-bg: #ffffff;
+  --bs-input-fg: #000000;
+  --bs-input-border: #d1d5db;
+  --bs-input-disabled-bg: #e5e7eb;
+  --bs-input-focus-border: #2196f3;
+
+  --bs-radius-md: 6px;
+  --bs-radius-sm: 4px;
+  --bs-radius-lg: 8px;
+
+  /* Default matches ULS (puvi) — body classes override these */
+  --bs-font-regular: puviregular, system-ui, -apple-system, sans-serif;
+  --bs-font-medium: puvimedium, system-ui, -apple-system, sans-serif;
+  --bs-font-bold: puvisemibold, system-ui, -apple-system, sans-serif;
+  --bs-font-light: puviregular, system-ui, -apple-system, sans-serif;
+
+  color: var(--bs-text);
+  background-color: var(--bs-body-bg);
+  font-family: var(--bs-font-regular);
+  font-size: 14px;
+  line-height: 1.428;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Dark mode — values from uls `app/styles/base/dark-mode.less`               */
+/* Always stacks on base: ulx-default-mode ulx-dark-mode                      */
+/* -------------------------------------------------------------------------- */
+.ulx-default-mode.ulx-dark-mode {
+  --bs-primary-text: #6e7bf7;
+  --bs-primary-disabled: #5a5f93;
+  --bs-primary-hover: #7983fc;
+  --bs-primary-layer1: #20212f;
+  --bs-primary-layer2: #292a3d;
+  --bs-primary-layer3: #34364f;
+  --bs-primary-layer4: #3e4163;
+
+  --bs-text: #e7e7e7;
+  --bs-text-secondary: #b7b7bf;
+  --bs-text-muted: #a8a8a8;
+  --bs-placeholder: #676a70;
+
+  --bs-body-bg: #1c1c1c;
+  --bs-surface: #242424;
+  --bs-surface-2: #2a2a2a;
+  --bs-surface-3: #303030;
+  --bs-secondary-bg: #303030;
+  --bs-nav-bg: #141414;
+  --bs-sidebar-bg: #1c1c1c;
+  --bs-sidebar-active-bg: #1f1f1f;
+  --bs-alert-bg: #2c1c02;
+  --bs-alert-border: #9e7e28;
+  --bs-overlay: rgba(30, 31, 43, 0.7);
+  --bs-shadow-overlay: 0 12px 32px rgba(0, 0, 0, 0.4);
+
+  --bs-border: #3a3a3a;
+  --bs-border-dark: #535353;
+
+  --bs-input-bg: #121212;
+  --bs-input-fg: #e7e7e7;
+  --bs-input-border: #535353;
+  --bs-input-disabled-bg: #363636;
+  --bs-input-focus-border: #6e7bf7;
+
+  --bs-success-bg: #021a0b;
+  --bs-warning-bg: #2c1c02;
+  --bs-danger-bg: #2b0205;
+  --bs-info-bg: #03213d;
+
+  color: var(--bs-text);
+  background-color: var(--bs-body-bg);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Color themes (light)                                                       */
+/* -------------------------------------------------------------------------- */
+.ulx-default-mode:not(.ulx-dark-mode).ulx-cobalt-theme {
+  --bs-primary: #2c66dd;
+  --bs-primary-text: #2c66dd;
+  --bs-primary-hover: #4b94f9;
+  --bs-primary-layer1: #fafdff;
+  --bs-primary-layer2: #eaf4ff;
+  --bs-primary-layer3: #ddedff;
+  --bs-primary-layer4: #aacef6;
+}
+
+.ulx-default-mode:not(.ulx-dark-mode).ulx-cardinal-theme {
+  --bs-primary: #c41e3a;
+  --bs-primary-text: #c41e3a;
+  --bs-primary-hover: #a01830;
+  --bs-primary-layer1: #fff5f7;
+  --bs-primary-layer2: #ffe8ec;
+  --bs-primary-layer3: #ffd6dd;
+  --bs-primary-layer4: #f5a3b0;
+}
+
+.ulx-default-mode:not(.ulx-dark-mode).ulx-fern-theme {
+  --bs-primary: #2d8a5e;
+  --bs-primary-text: #2d8a5e;
+  --bs-primary-hover: #24704c;
+  --bs-primary-layer1: #f3faf6;
+  --bs-primary-layer2: #e5f5ec;
+  --bs-primary-layer3: #d0ebdb;
+  --bs-primary-layer4: #8fc9a8;
+}
+
+.ulx-default-mode:not(.ulx-dark-mode).ulx-tangerine-theme {
+  --bs-primary: #e67e22;
+  --bs-primary-text: #e67e22;
+  --bs-primary-hover: #c96a16;
+  --bs-primary-layer1: #fff8f2;
+  --bs-primary-layer2: #ffeedd;
+  --bs-primary-layer3: #ffe0c2;
+  --bs-primary-layer4: #f5c08a;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Color themes (dark) — values from uls `app/styles/base/themes.less`        */
+/* -------------------------------------------------------------------------- */
+.ulx-default-mode.ulx-dark-mode.ulx-cobalt-theme {
+  --bs-primary: #216aff;
+  --bs-primary-text: #4995ff;
+  --bs-primary-hover: #1c4ab8;
+  --bs-primary-disabled: #3057a7;
+  --bs-primary-layer1: #20242f;
+  --bs-primary-layer2: #292e3d;
+  --bs-primary-layer3: #343a4f;
+  --bs-primary-layer4: #3e4863;
+}
+
+.ulx-default-mode.ulx-dark-mode.ulx-cardinal-theme {
+  --bs-primary: #e3402e;
+  --bs-primary-text: #ff4958;
+  --bs-primary-hover: #a62219;
+  --bs-primary-disabled: #b3473c;
+  --bs-primary-layer1: #2f2021;
+  --bs-primary-layer2: #3f2a2b;
+  --bs-primary-layer3: #4f3436;
+  --bs-primary-layer4: #633e40;
+}
+
+.ulx-default-mode.ulx-dark-mode.ulx-fern-theme {
+  --bs-primary: #0c8844;
+  --bs-primary-text: #10a654;
+  --bs-primary-hover: #07823f;
+  --bs-primary-disabled: #1e6b41;
+  --bs-primary-layer1: #202f2a;
+  --bs-primary-layer2: #293d35;
+  --bs-primary-layer3: #344f45;
+  --bs-primary-layer4: #3e635c;
+}
+
+.ulx-default-mode.ulx-dark-mode.ulx-tangerine-theme {
+  --bs-primary: #ebb625;
+  --bs-primary-fg: #000000;
+  --bs-primary-text: #eeaf03;
+  --bs-primary-hover: #c49016;
+  --bs-primary-disabled: #9b7a21;
+  --bs-primary-layer1: #2f2b20;
+  --bs-primary-layer2: #3d3729;
+  --bs-primary-layer3: #4f4734;
+  --bs-primary-layer4: #63583e;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Font face switching (product body classes — same as uls_v2 root-config)    */
+/* -------------------------------------------------------------------------- */
+body.lato,
+body.lato2 {
+  --bs-font-regular: lato2regular, system-ui, sans-serif;
+  --bs-font-medium: lato2semibold, system-ui, sans-serif;
+  --bs-font-bold: lato2bold, system-ui, sans-serif;
+  --bs-font-light: lato2light, system-ui, sans-serif;
+}
+
+body.roboto {
+  --bs-font-regular: robotoregular, system-ui, sans-serif;
+  --bs-font-medium: robotomedium, system-ui, sans-serif;
+  --bs-font-bold: robotobold, system-ui, sans-serif;
+  --bs-font-light: robotolight, system-ui, sans-serif;
+}
+
+body.manrope {
+  --bs-font-regular: manroperegular, system-ui, sans-serif;
+  --bs-font-medium: manropesemibold, system-ui, sans-serif;
+  --bs-font-bold: manropebold, system-ui, sans-serif;
+  --bs-font-light: manropelight, system-ui, sans-serif;
+}
+
+body.zoho-puvi,
+body.puvi {
+  --bs-font-regular: puviregular, system-ui, sans-serif;
+  --bs-font-medium: puvimedium, system-ui, sans-serif;
+  --bs-font-bold: puvisemibold, system-ui, sans-serif;
+  --bs-font-light: puviregular, system-ui, sans-serif;
+}
+
+body.dyslexic {
+  --bs-font-regular: opendyslexicregular, system-ui, sans-serif;
+  --bs-font-medium: opendyslexicbold, system-ui, sans-serif;
+  --bs-font-bold: opendyslexicbold, system-ui, sans-serif;
+  --bs-font-light: opendyslexicregular, system-ui, sans-serif;
+}

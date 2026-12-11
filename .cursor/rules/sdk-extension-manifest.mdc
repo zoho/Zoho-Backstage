@@ -1,0 +1,9 @@
+---
+description: Author Eventz SDK extension plugin manifests that satisfy server validation
+globs: **/plugin-manifest.json
+alwaysApply: false
+---
+
+# SDK Extension Manifest
+
+Follow @.agents/skills/sdk-extension-builder/rules/sdk-extension-manifest.md

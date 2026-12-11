@@ -1,0 +1,8 @@
+---
+description: Build Backstage extension widgets with React, PrimeReact, Tailwind tokens, and the required SDK scripts
+alwaysApply: false
+---
+
+# SDK Extension HTML
+
+Follow @.agents/skills/sdk-extension-builder/rules/sdk-extension-html.md

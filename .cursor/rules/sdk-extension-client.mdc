@@ -1,0 +1,8 @@
+---
+description: Use the Backstage frame client safely from extension widgets
+alwaysApply: false
+---
+
+# SDK Extension Client
+
+Follow @.agents/skills/sdk-extension-builder/rules/sdk-extension-client.md
